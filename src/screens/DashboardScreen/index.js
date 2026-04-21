@@ -96,7 +96,6 @@ const Dashboard = ({ navigation }) => {
       <SafeAreaView>
         <Screen>
           <FlatList
-          onRefresh={getAppointments}
             data={appointments}
             keyExtractor={(appointment) => appointment.id}
             renderItem={({ item }) =>
